@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký ở ký túc xá học kỳ hè</title>
+  </head>
+  <body>
+    <h1>Đăng ký ở ký túc xá học kỳ hè</h1>
+    <p>Phiếu dành cho sinh viên ở lại trường học kỳ hè. Hạn nộp: hết ngày 30 tháng 5.</p>
+    <form action="/phong-he" method="post">
+      <p>
+        <label for="ho-ten">Họ tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" required>
+      </p>
+      <p>
+        <label for="ma-sinh-vien">Mã sinh viên</label>
+        <input type="text" id="ma-sinh-vien" name="ma_sinh_vien" required>
+      </p>
+      <!-- Bài N1: thêm các phần còn thiếu của phiếu ở đây (xem bảng trong đề). -->
+      <button type="submit">Gửi phiếu</button>
+    </form>
+
+
+
+
+
+    <p>
+  Loại phòng:
+  <input type="radio" id="4-nguoi" name="so-nguoi" value="4-nguoi" required>
+  <label for="tai-tiem">Phòng 4 người</label>
+  <input type="radio" id="6-nguoi" name="so-nguoi" value="6-nguoi">
+  <label for="giao-tan-noi">Phòng 6 người</label>
+</p>
+<p>
+  <label for="khu-nhan">Khu nhà</label>
+  <select id="khu-nhan" name="khu_nhan">
+    <option value="nha-A">Nhà A</option>
+    <option value="nha-B">Nhà B</option>
+    <option value="nha-C">Nhà C</option>
+    <option value="nha-D">Nhà D</option>
+  </select>
+</p>
+<p>
+  Tiện ích muốn dùng:
+  <input type="checkbox" id="may-giat-chung" name="dich_vu" value="may-giat-chung">
+  <label for="may-giat-chung">Máy giặt chung</label>
+  <input type="checkbox" id="tu-lanh-chung" name="dich_vu" value="tu-lanh-chung">
+  <label for="tu-lanh-chung">Tủ lạnh chung</label>
+  <input type="checkbox" id="xe-dap" name="dich_vu" value="xe-dap">
+  <label for="xe-dap">Chỗ để xe đạp</label>
+</p>
+<p>
+  <label for="ghi-chu">Ghi chú</label>
+  <textarea id="ghi-chu" name="ghi_chu" maxlength="200"></textarea>
+</p>
+<button type="submit">Gửi phiếu</button>
+<button type="reset">Nhập lại</button>
+  </body>
+</html>
